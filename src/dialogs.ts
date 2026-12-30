@@ -4,6 +4,12 @@ import {t} from './lang'
 
 type Panel = 'suite' | 'privacy' | 'guide' | 'formats'
 
+function suiteLink(name: string) {
+  if (name === 'FileUV') return name
+  const slug = name === 'TextUV' ? 'textuv-inspector' : name.toLowerCase()
+  return `<a href="https://0x0dc.github.io/${slug}/" target="_blank" rel="noopener noreferrer">${name} <span aria-hidden="true">↗</span></a>`
+}
+
 function suiteInfo() {
   const items = [
     ['TextUV', 'cursor', t('Rivela ciò che si nasconde nel testo.', 'Reveal what’s hidden in text.')],
@@ -12,10 +18,10 @@ function suiteInfo() {
     ['FileUV', 'file', t('Mostra gli indizi sul formato dei file.', 'Inspect evidence of a file’s format.')],
     ['PhotoUV', 'image', t('Mostra i metadati delle fotografie.', 'View photo metadata.')]
   ] as const
-  return `<p>${t('Cinque strumenti indipendenti e gratuiti. Le informazioni sul tuo file restano in FileUV.',
-    'Five independent, free tools. Information about your file stays in FileUV.')}</p>
+  return `<p>${t('Cinque strumenti indipendenti e gratuiti. Le informazioni sul tuo file restano in FileUV. Gli altri strumenti si aprono online in una nuova scheda.',
+    'Five independent, free tools. Information about your file stays in FileUV. Other tools open online in a new tab.')}</p>
     <ul class="suite-list">${items.map(([name, glyph, summary]) => `<li class="${name}">
-    <i>${icon(glyph, 22)}</i><div><strong>${name}</strong>
+    <i>${icon(glyph, 22)}</i><div><strong>${suiteLink(name)}</strong>
     ${name === 'FileUV' ? `<small>${t('In uso', 'In use')}</small>` : ''}<p>${summary}</p></div></li>`).join('')}</ul>`
 }
 

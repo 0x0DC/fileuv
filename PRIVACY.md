@@ -18,4 +18,6 @@ The name, measurements and recognized signature are visible on screen. Bytes out
 
 When you load a web-hosted copy, the host receives normal web request information, such as your network address and requested path. Its operators control logs and any changes to the site. The standalone build includes its resources in one file. You can build it locally and open `dist/index.html` while disconnected.
 
+Opening the UV Suite menu works offline. Choosing another tool follows a fixed link to GitHub Pages in a new tab. Your browser contacts the destination host without sending a referrer, your input or your results.
+
 Development servers and test runners are separate tools with their own network behavior. Use synthetic data for debugging. When reporting an issue, share reproducible steps with an invented example. Leave personal filenames, real file contents and unredacted byte displays out of reports.

@@ -180,6 +180,8 @@ dialog::backdrop { background:#08090fbe; backdrop-filter:blur(4px) }
 .dialog-body p+p { margin-top:.8em }
 .suite-list { padding:0; list-style:none; margin-top:16px }
 .suite-list li, .format-list div { display:flex; gap:13px; align-items:center; padding:13px 0; border-bottom:1px solid var(--line) }
+.suite-list a{color:var(--warm);text-underline-offset:3px;display:inline-block;min-height:24px}
+.suite-list a:hover{text-decoration-thickness:2px}
 .suite-list p { font-size:.865rem; line-height:1.36; color:var(--muted) }
 .suite-list strong,.format-list dt { color:var(--text) }
 .suite-list small { color:var(--warm); margin-left:11px; font-weight:600 }

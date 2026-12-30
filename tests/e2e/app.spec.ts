@@ -144,6 +144,13 @@ test('suite, privacy, formats, help and byte navigation by keyboard', async ({pa
     await expect(page.locator('#close')).toBeFocused()
     if (id === 'suite') {
       await expect(page.locator('.suite-list li')).toHaveCount(5)
+      const links = page.locator('dialog a')
+      await expect(links).toHaveCount(4)
+      for (const slug of ['textuv-inspector', 'tabuv', 'linkuv', 'photouv']) {
+        const link = page.locator(`dialog a[href="https://0x0dc.github.io/${slug}/"]`)
+        await expect(link).toHaveAttribute('target', '_blank')
+        await expect(link).toHaveAttribute('rel', 'noopener noreferrer')
+      }
       await expect(page.locator('.FileUV small')).toHaveText('In uso')
     }
     await page.keyboard.press('Escape')
