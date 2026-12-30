@@ -1,6 +1,6 @@
 # FileUV
 
-[**Open FileUV**](https://0x0dc.github.io/fileuv/) · [Download 0.1.0](https://github.com/0x0DC/fileuv/releases/tag/v0.1.0) · [Source code](https://github.com/0x0DC/fileuv) · [Project page](https://orbitadc.it/progetti/fileuv/) · [UV Suite](https://orbitadc.it/progetti/uv-suite/)
+[**Open FileUV**](https://0x0dc.github.io/fileuv/) · [Download 0.1.0](https://github.com/0x0DC/fileuv/releases/tag/v0.1.0) · [Source code](https://github.com/0x0DC/fileuv) · [Project overview on Orbita DC](https://orbitadc.it/progetti/uv-suite/#fileuv)
 
 **Compare a file’s name, declared MIME type and first bytes, on your own device.** FileUV is an English and Italian browser tool in UV Suite by Orbita DC. You can try it without supplying a file.
 
